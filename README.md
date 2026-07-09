@@ -20,7 +20,7 @@
 
 - ⚡ Fun fact **I can fix bugs but with enough coffee**
 
-- 👨‍💻 All of my projects are available at **[https://www.linkedin.com/in/saksham-rathore-435071393/](https://www.linkedin.com/in/saksham-rathore-435071393/)**
+- 👨‍💻 All of my projects are available at (https://www.linkedin.com/in/saksham-rathore-435071393/)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
