@@ -2,7 +2,7 @@
 
 ### A passionate Software Developer.
 
-<p align="left"> <img src="https://github-readme-stats.vercel.app/api?username=iamsaksham1&show_icons=true&theme=tokyonight" /></p>
+<p align="left"> <img src="https://streak-stats.demolab.com?user=iamsaksham1&theme=tokyonight" /></p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=iamsaksham1" alt="iamsaksham1" /></a> </p>
 
